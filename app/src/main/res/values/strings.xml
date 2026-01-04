@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Learning Plan</string>
+    <string name="empty_subjects">你还没有添加任何一个学习方向\n点击 + 以添加一个新方向</string>
+    <string name="empty_tasks">你还没有创建任何一个任务\n点击 + 以创建一个新任务</string>
+    <string name="empty_upcoming_tasks">你还没有正在进行的任务\n点击 + 以创建一个新任务</string>
+    <string name="empty_completed_tasks">你还没有已完成的任务</string>
+    <string name="empty_sessions">你还没有学习记录\n开始一段学习以记录你的进步</string>
+</resources>
